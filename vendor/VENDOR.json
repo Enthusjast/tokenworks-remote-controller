@@ -1,0 +1,307 @@
+{
+  "source": {
+    "repository": "https://git.ustc.edu.cn/wangfeng/tokenworks-mobile.git",
+    "branch": "fix/pairing-sas-nonce",
+    "commit": "3a51de613e52e8dbbced54a2eaa4aeeb43afe830",
+    "remoteTipAtSync": "3a51de613e52e8dbbced54a2eaa4aeeb43afe830",
+    "artifactMirror": "TokenWorks edition/plugins/tokenworks-remote",
+    "artifactMirrorCommit": "9a1ef10d2ec70aed3ebd4a93ae457e70c9235e6d"
+  },
+  "toolchain": {
+    "rust": "1.88.0",
+    "wasmBindgen": "0.2.130",
+    "node": "v24.11.1",
+    "features": [
+      "wasm"
+    ]
+  },
+  "packages": {
+    "companion-protocol": {
+      "path": "packages/companion-protocol",
+      "license": "MIT",
+      "files": {
+        "LICENSE": "6fe7a117d2908a0b40175d60a0c19138abf003daadac974141cb3a4f5d5fd6b8",
+        "codec.js": "6517fc16ff56279c333f6fae58e86ff6dd8cae8f7596c21c6d1d893fd1d707ec",
+        "index.js": "fafedd79eccbe976942448268fb887884b0e14fdc213a3226989964caac7293d",
+        "package.json": "1239d4d885dcad42201a27ed9324f8f0f760b78700d8db9ced39a511cffe7eae",
+        "state.js": "4aca89e4ffc99d149d6c46d13f7d43461ba949219862564c702aa002179183c4",
+        "types.js": "01ae2a5b120382f9a648ced7ee8507493a134f216d100fc61600c6c9738235d2",
+        "validation.js": "376efb7f50aca0859564451d7510752813eae8568e7bd6f170ce1a509dc90567"
+      }
+    },
+    "channel-core": {
+      "path": "packages/channel-core",
+      "license": "MIT",
+      "files": {
+        "LICENSE": "6fe7a117d2908a0b40175d60a0c19138abf003daadac974141cb3a4f5d5fd6b8",
+        "package.json": "dbf8353f77358bc12169b7bb7301e1978d5b503e002ee927229a8993672818fc",
+        "tokenworks_channel_core.js": "29cd603fdd7ad0064c3039ff105c72151396bedc5bc3595b079806e352db5fde",
+        "tokenworks_channel_core_bg.wasm": "352b5836e09bef4f04c082c7cc3f9c7aea42e14b1edf3cfa2fd7dab2e9d1847c"
+      },
+      "rustDependenciesSha256": "f68856f465161cb36e8f421cb81abd49a131743aa526735ba7e18222d2f319b5",
+      "rustDependencies": [
+        {
+          "name": "aead",
+          "version": "0.5.2",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/RustCrypto/traits"
+        },
+        {
+          "name": "aes",
+          "version": "0.8.4",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/RustCrypto/block-ciphers"
+        },
+        {
+          "name": "aes-gcm",
+          "version": "0.10.3",
+          "license": "Apache-2.0 OR MIT",
+          "repository": "https://github.com/RustCrypto/AEADs"
+        },
+        {
+          "name": "blake2",
+          "version": "0.10.6",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/RustCrypto/hashes"
+        },
+        {
+          "name": "block-buffer",
+          "version": "0.10.4",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/RustCrypto/utils"
+        },
+        {
+          "name": "bumpalo",
+          "version": "3.20.4",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/fitzgen/bumpalo"
+        },
+        {
+          "name": "cfg-if",
+          "version": "1.0.5",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/rust-lang/cfg-if"
+        },
+        {
+          "name": "chacha20",
+          "version": "0.9.1",
+          "license": "Apache-2.0 OR MIT",
+          "repository": "https://github.com/RustCrypto/stream-ciphers"
+        },
+        {
+          "name": "chacha20poly1305",
+          "version": "0.10.1",
+          "license": "Apache-2.0 OR MIT",
+          "repository": "https://github.com/RustCrypto/AEADs/tree/master/chacha20poly1305"
+        },
+        {
+          "name": "cipher",
+          "version": "0.4.4",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/RustCrypto/traits"
+        },
+        {
+          "name": "crypto-common",
+          "version": "0.1.7",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/RustCrypto/traits"
+        },
+        {
+          "name": "ctr",
+          "version": "0.9.2",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/RustCrypto/block-modes"
+        },
+        {
+          "name": "curve25519-dalek",
+          "version": "4.1.3",
+          "license": "BSD-3-Clause",
+          "repository": "https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek"
+        },
+        {
+          "name": "digest",
+          "version": "0.10.7",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/RustCrypto/traits"
+        },
+        {
+          "name": "futures-core",
+          "version": "0.3.34",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/rust-lang/futures-rs"
+        },
+        {
+          "name": "futures-task",
+          "version": "0.3.34",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/rust-lang/futures-rs"
+        },
+        {
+          "name": "futures-util",
+          "version": "0.3.34",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/rust-lang/futures-rs"
+        },
+        {
+          "name": "generic-array",
+          "version": "0.14.7",
+          "license": "MIT",
+          "repository": "https://github.com/fizyk20/generic-array.git"
+        },
+        {
+          "name": "getrandom",
+          "version": "0.2.17",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/rust-random/getrandom"
+        },
+        {
+          "name": "ghash",
+          "version": "0.5.1",
+          "license": "Apache-2.0 OR MIT",
+          "repository": "https://github.com/RustCrypto/universal-hashes"
+        },
+        {
+          "name": "inout",
+          "version": "0.1.4",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/RustCrypto/utils"
+        },
+        {
+          "name": "js-sys",
+          "version": "0.3.107",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys"
+        },
+        {
+          "name": "opaque-debug",
+          "version": "0.3.1",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/RustCrypto/utils"
+        },
+        {
+          "name": "pin-project-lite",
+          "version": "0.2.17",
+          "license": "Apache-2.0 OR MIT",
+          "repository": "https://github.com/taiki-e/pin-project-lite"
+        },
+        {
+          "name": "poly1305",
+          "version": "0.8.0",
+          "license": "Apache-2.0 OR MIT",
+          "repository": "https://github.com/RustCrypto/universal-hashes"
+        },
+        {
+          "name": "polyval",
+          "version": "0.6.2",
+          "license": "Apache-2.0 OR MIT",
+          "repository": "https://github.com/RustCrypto/universal-hashes"
+        },
+        {
+          "name": "proc-macro2",
+          "version": "1.0.107",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/dtolnay/proc-macro2"
+        },
+        {
+          "name": "quote",
+          "version": "1.0.47",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/dtolnay/quote"
+        },
+        {
+          "name": "rand_core",
+          "version": "0.6.4",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/rust-random/rand"
+        },
+        {
+          "name": "sha2",
+          "version": "0.10.9",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/RustCrypto/hashes"
+        },
+        {
+          "name": "slab",
+          "version": "0.4.12",
+          "license": "MIT",
+          "repository": "https://github.com/tokio-rs/slab"
+        },
+        {
+          "name": "snow",
+          "version": "0.9.7",
+          "license": "Apache-2.0 OR MIT",
+          "repository": "https://github.com/mcginty/snow"
+        },
+        {
+          "name": "subtle",
+          "version": "2.6.1",
+          "license": "BSD-3-Clause",
+          "repository": "https://github.com/dalek-cryptography/subtle"
+        },
+        {
+          "name": "syn",
+          "version": "3.0.10",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/dtolnay/syn"
+        },
+        {
+          "name": "typenum",
+          "version": "1.20.1",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/paholg/typenum"
+        },
+        {
+          "name": "unicode-ident",
+          "version": "1.0.27",
+          "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+          "repository": "https://github.com/dtolnay/unicode-ident"
+        },
+        {
+          "name": "universal-hash",
+          "version": "0.5.1",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/RustCrypto/traits"
+        },
+        {
+          "name": "wasm-bindgen",
+          "version": "0.2.130",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/wasm-bindgen/wasm-bindgen"
+        },
+        {
+          "name": "wasm-bindgen-macro",
+          "version": "0.2.130",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro"
+        },
+        {
+          "name": "wasm-bindgen-macro-support",
+          "version": "0.2.130",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support"
+        },
+        {
+          "name": "wasm-bindgen-shared",
+          "version": "0.2.130",
+          "license": "MIT OR Apache-2.0",
+          "repository": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared"
+        },
+        {
+          "name": "zeroize",
+          "version": "1.9.2",
+          "license": "Apache-2.0 OR MIT",
+          "repository": "https://github.com/RustCrypto/utils"
+        }
+      ]
+    }
+  },
+  "localChanges": {
+    "companion-protocol/validation.js": {
+      "reason": "Local desktop hello.client.platform support on companion v1.2. The digest below describes the reconstructed pre-change file, not an independently verified bridge release.",
+      "baseCommit": "3a51de613e52e8dbbced54a2eaa4aeeb43afe830",
+      "before": "const CLIENT_PLATFORMS = new Set(['android', 'ios', 'harmony']);",
+      "after": "const CLIENT_PLATFORMS = new Set(['android', 'ios', 'harmony', 'desktop']);",
+      "reconstructedSha256": "84130687f9f927baf42a38e4e20924dafd16ea1c25fe5765dfd4ee2cd0eb18bd"
+    }
+  }
+}

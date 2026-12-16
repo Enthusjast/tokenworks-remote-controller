@@ -1,0 +1,15 @@
+{
+  "name": "pairing-code-nonce",
+  "handshakeHash": "c65e61f2c46a59ff32606bfc6ace38986633029cf6c13d1418b7c4146b150500",
+  "devicePublicKey": "043988322ab9f52c7f11d5d1aa92a2ac0b00275bcad8e934682257323fda672482855b7389f116c19c0014311c3d57dc02001e3a0ec8bd90c797732034aacd9918",
+  "cases": [
+    {
+      "pairingNonce": "61ac5fb253b0cdac2a8bd4bb4daf73d49fdcdea6093c21d65f6affda91181adc",
+      "pairingCode": "721191"
+    },
+    {
+      "pairingNonce": "3bc19e1882be4d417aae4fb359309f7aab5caa50324c2f51c2725bbe62fd18ae",
+      "pairingCode": "554298"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: tokenworks-remote-controller
+      name: '@ustc/tokenworks-remote-controller'

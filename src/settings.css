@@ -1,0 +1,72 @@
+.twrc {
+  --twrc-line: var(--dsw-alias-border-l2, color-mix(in srgb, currentColor 18%, transparent));
+  --twrc-muted: var(--dsw-alias-label-secondary, inherit);
+  color: var(--dsw-alias-label-primary, inherit);
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  container-type: inline-size;
+}
+.twrc :where(h2, h3, h4, p, ul, figure, fieldset, pre) { margin: 0; padding: 0; }
+.twrc h2 { font-size: 18px; font-weight: 600; margin-block-end: 12px; }
+.twrc :where(select, input:not([type='radio'], [type='checkbox'])) { max-width: 100%; }
+.twrc select { display: block; min-height: 32px; color: inherit; background: var(--dsw-alias-bg-layer-1, transparent); border: 1px solid var(--twrc-line); border-radius: 6px; padding: 4px; }
+.twrc fieldset { min-width: 0; border: 0; }
+.twrc section { padding-block: 16px; border-bottom: 1px solid var(--twrc-line); }
+.twrc section:first-child { padding-top: 0; }
+.twrc h3 { font-size: 15px; font-weight: 600; }
+.twrc h4, .twrc legend { font-size: 14px; font-weight: 600; }
+.twrc h4 { min-width: 0; flex: 1 1 10rem; }
+.twrc legend { padding: 0; }
+.twrc p, .twrc h4, .twrc form, .twrc label, .twrc figure, .twrc fieldset fieldset { margin-block: 6px; }
+.twrc label:not(.twrc-choice), .twrc small { display: block; }
+.twrc small, .twrc-muted, .twrc-origin { font-size: 13px; color: var(--twrc-muted); }
+.twrc .twrc-card {
+  padding: 14px 16px;
+  margin-top: 12px;
+  border: 1px solid var(--dsw-alias-settings-card-stroke, var(--twrc-line));
+  border-radius: var(--dsw-radius-xl, 12px);
+  background-color: var(--dsw-alias-settings-card-fill, transparent);
+}
+.twrc .twrc-row, .twrc .twrc-actions, .twrc .twrc-form { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.twrc .twrc-row { justify-content: space-between; gap: 12px; }
+.twrc .twrc-actions { margin-block: 8px; }
+.twrc .twrc-row > .twrc-actions { margin-block: 0; }
+.twrc-grow, .twrc-form > :first-child { flex: 1 1 12rem; min-width: 0; }
+.twrc .twrc-choice { display: flex; gap: 8px; align-items: flex-start; padding-block: 5px; cursor: pointer; }
+.twrc .twrc-choice input { flex-shrink: 0; margin: 4px 0 0; }
+.twrc li { list-style: none; padding-block: 10px; }
+.twrc li + li { border-top: 1px solid var(--twrc-line); }
+.twrc summary, .twrc button.twrc-link { min-height: 28px; padding: 3px 0; color: inherit; font: inherit; cursor: pointer; }
+.twrc button.twrc-link { background: transparent; border: 0; text-align: start; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.twrc summary:hover, .twrc button.twrc-link:hover { text-decoration: underline; }
+.twrc :disabled { cursor: not-allowed; }
+.twrc :focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.twrc details { padding-block: 6px; }
+.twrc fieldset > details { margin-top: 10px; }
+.twrc .twrc-warning, .twrc .twrc-feedback, .twrc .twrc-confirm, .twrc .twrc-pair {
+  margin-block: 10px;
+  padding: 8px 12px;
+  border-radius: var(--dsw-radius-l, 8px);
+  background: color-mix(in srgb, currentColor 5%, transparent);
+}
+.twrc .twrc-warning { border-inline-start: 3px solid var(--dsw-alias-label-error, currentColor); }
+.twrc .twrc-pair strong { display: block; font: 600 24px/1.5 var(--dsw-font-mono, monospace); font-variant-numeric: tabular-nums; letter-spacing: .2em; }
+.twrc pre { white-space: pre-wrap; overflow-wrap: anywhere; user-select: text; font: 13px/1.55 var(--dsw-font-mono, monospace); }
+.twrc .twrc-detail { max-height: 14rem; overflow: auto; border: 1px solid var(--twrc-line); border-radius: 8px; padding: 10px; }
+.twrc .twrc-detail[data-expanded='true'] { max-height: none; }
+.twrc-history-items { max-height: 50vh; overflow: auto; overflow-anchor: none; overscroll-behavior: contain; }
+.twrc-history-items article { border-inline-start: 2px solid var(--twrc-line); padding-inline-start: 10px; margin-bottom: 14px; }
+.twrc figure img { display: block; max-width: 100%; max-height: 60vh; object-fit: contain; }
+@container (max-width: 395px) {
+  .twrc .twrc-card { padding: 10px; }
+  .twrc .twrc-row, .twrc .twrc-form { align-items: stretch; flex-direction: column; gap: 6px; }
+  .twrc .twrc-row > *, .twrc-form > :first-child { flex: none; }
+}
+@media (pointer: coarse) {
+  .twrc button, .twrc summary, .twrc .twrc-choice { min-height: 44px; }
+}
+@media (forced-colors: active) {
+  .twrc .twrc-card, .twrc .twrc-warning { border-color: CanvasText; }
+  .twrc .twrc-link { color: LinkText; }
+}
